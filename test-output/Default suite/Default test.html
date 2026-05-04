@@ -57,9 +57,9 @@ function toggleAllBoxes() {
 <tr>
 <td>Tests passed/Failed/Skipped:</td><td>0/0/18</td>
 </tr><tr>
-<td>Started on:</td><td>Wed Mar 25 15:23:44 IST 2026</td>
+<td>Started on:</td><td>Sun Apr 19 12:54:01 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>70 seconds (70269 ms)</td>
+<tr><td>Total time:</td><td>107 seconds (107065 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -78,7 +78,7 @@ function toggleAllBoxes() {
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -115,14 +115,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -136,9 +136,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace198250778", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace198250778'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1446676917", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1446676917'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -175,14 +175,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -197,8 +197,8 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
 </pre></div></td>
-<td>66</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>103</td>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-skipped'>
 <tr><td colspan='4' align='center'><b>SKIPPED CONFIGURATIONS</b></td></tr>
@@ -212,87 +212,87 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
 <td title='testCases.FastFreightTest.setup()'><b>setup</b><br>Test class: testCases.FastFreightTest</td>
 <td></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-skipped'>
 <tr><td colspan='4' align='center'><b>SKIPPED TESTS</b></td></tr>
@@ -303,9 +303,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOMTMT9997, 1062045860, 2 Collect, 99, 480863, 485034, 451610, , 3, 3, 0, , 426, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072640369, 3 Prepaid , 99, 454227, 420863, 454227, , 1, 1, 96, , 277, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -342,14 +342,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -363,9 +363,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1266602046", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1266602046'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1252142274", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1252142274'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -402,14 +402,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -425,11 +425,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOMLML9997, 1071649621, 3 Prepaid , 99, 440701, 4269330, 465037, , 61, 61, 0, , 2117, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1070780337, 3 Prepaid , 99, 416240, 488497, 9471, , 2, 2, 172, , 789, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -466,14 +466,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -487,9 +487,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace768702707", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace768702707'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1179314953", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1179314953'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -526,14 +526,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -549,11 +549,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072640369, 3 Prepaid , 99, 454227, 420863, 454227, , 1, 1, 0, , 277, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOMLML9997, 1071649621, 3 Prepaid , 99, 440701, 4269330, 465037, , 61, 61, 45, , 2117, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -590,14 +590,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -611,9 +611,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1734023423", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1734023423'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1003521077", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1003521077'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -650,14 +650,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -673,11 +673,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOHXHX9997, 1072646359, 3 Prepaid , 99, 654859, 447714, 487322, , 1, 1, 0, , 1114, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606658, 2 Collect, 99, 23810, 474044, 56381, , 1, 1, 45, , 5600, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -714,14 +714,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -735,9 +735,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1745904086", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1745904086'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace853186557", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace853186557'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -774,14 +774,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -797,11 +797,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1067317090, 3 Prepaid , 99, 490486, 4267126, 461313, , 2, 2, 0, , 1500, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOHXHX9997, 1072646359, 3 Prepaid , 99, 654859, 447714, 487322, , 1, 1, 123, , 1114, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -838,14 +838,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -859,9 +859,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1662312252", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1662312252'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1929955360", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1929955360'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -898,14 +898,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -921,11 +921,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606660, 2 Collect, 99, 23810, 474044, 56381, , 1, 1, 0, , 1, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606672, 3 Prepaid , 99, 468536, 604563, 415446, , 3, 3, 120, , 1200, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -962,14 +962,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -983,9 +983,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1515793520", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1515793520'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace234988139", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace234988139'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1022,14 +1022,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1045,11 +1045,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1067255846, 3 Prepaid , 99, 426894, 394536, 396448, , 1, 1, 0, , 880, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1070782470, 3 Prepaid , 99, 489023, 417094, 482948, , 1, 1, 87, , 2000, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1086,14 +1086,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1107,9 +1107,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace935818862", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace935818862'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1027623306", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1027623306'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1146,14 +1146,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1169,11 +1169,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606723, 2 Collect, 99, 23810, 474044, 56381, , 1, 1, 0, , 1, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606723, 2 Collect, 99, 23810, 474044, 56381, , 1, 1, 56, , 245, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1210,14 +1210,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1231,9 +1231,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1871838170", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1871838170'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace52513709", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace52513709'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1270,14 +1270,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1293,11 +1293,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606658, 2 Collect, 99, 23810, 474044, 56381, , 1, 1, 0, , 1, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1067317165, 3 Prepaid , 99, 490486, 4260819, 461313, , 1, 1, 98, , 300, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1334,14 +1334,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1355,9 +1355,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace300526628", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace300526628'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1210734791", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1210734791'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1394,14 +1394,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1417,11 +1417,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1070782470, 3 Prepaid , 99, 489023, 417094, 482948, , 1, 1, 0, , 2000, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1071641322, 3 Prepaid , 99, 404080, 5090313, 461313, , 1, 1, 67, , 600, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1458,14 +1458,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1479,9 +1479,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1675999402", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1675999402'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1788270137", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1788270137'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1518,14 +1518,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1541,11 +1541,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606711, 2 Collect, 99, 23810, 474043, 56381, , 1, 1, 0, , 1, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606684, 2 Collect, 99, 468536, 604563, 415446, , 1, 1, 96, , 345, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1582,14 +1582,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1603,9 +1603,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1341975886", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1341975886'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1338435446", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1338435446'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1642,14 +1642,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1665,11 +1665,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1067317165, 3 Prepaid , 99, 490486, 4260819, 461313, , 1, 1, 0, , 300, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOMLML9997, 1073315056, 2 Collect, 99, 447191, 431149, 431149, , 12, 12, 234, , 3471, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1706,14 +1706,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1727,9 +1727,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1114681666", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1114681666'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1366342658", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1366342658'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1766,14 +1766,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1789,11 +1789,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1070780337, 3 Prepaid , 99, 416240, 488497, 9471, , 2, 2, 0, , 789, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606709, 2 Collect, 99, 23810, 474043, 56381, , 1, 1, 789, , 678, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1830,14 +1830,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1851,9 +1851,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1752402342", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1752402342'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1722868231", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1722868231'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1890,14 +1890,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1913,11 +1913,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606709, 2 Collect, 99, 23810, 474043, 56381, , 1, 1, 0, , 1, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606711, 2 Collect, 99, 23810, 474043, 56381, , 1, 1, 45, , 456, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1954,14 +1954,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1975,9 +1975,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace816576412", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace816576412'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace261477965", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace261477965'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2014,14 +2014,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2037,11 +2037,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606672, 2 Collect, 99, 23810, 474044, 56381, , 1, 1, 0, , 1, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606660, 2 Collect, 99, 23810, 474044, 56381, , 1, 1, 72, , 1650, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2078,14 +2078,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2099,9 +2099,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1101970356", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1101970356'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1557020887", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1557020887'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2138,14 +2138,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2161,11 +2161,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1071641322, 3 Prepaid , 99, 404080, 5090313, 461313, , 1, 1, 0, , 600, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOMTMT9997, 1062045860, 2 Collect, 99, 480863, 485034, 451610, , 3, 3, 789, , 426, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2202,14 +2202,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2223,9 +2223,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1752223660", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1752223660'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace668948486", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace668948486'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2262,14 +2262,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2285,11 +2285,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOMLML9997, 1073315056, 2 Collect, 99, 447191, 431149, 431149, , 12, 12, 0, , 3471, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1067255846, 3 Prepaid , 99, 426894, 394536, 396448, , 1, 1, 189, , 880, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2326,14 +2326,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2347,9 +2347,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace38914319", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace38914319'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1507222570", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1507222570'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2386,14 +2386,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2409,11 +2409,11 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 <tr>
-<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1072606684, 2 Collect, 99, 23810, 474044, 56381, , 1, 1, 0, , 1, </td>
+<td title='testCases.FastFreightTest.createFreightBill()'><b>createFreightBill</b><br>Test class: testCases.FastFreightTest<br>Parameters: TOTOTO9997, 1067317090, 3 Prepaid , 99, 490486, 4267126, 461313, , 2, 2, 145, , 1500, </td>
 <td><div><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2450,14 +2450,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2471,9 +2471,9 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	at org.openqa.selenium.remote.RemoteWebDriver.get(RemoteWebDriver.java:300)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	... 34 more
-</pre></div><a href='#' onClick='toggleBox("stack-trace1119955774", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1119955774'><pre>java.lang.reflect.UndeclaredThrowableException
-	at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+</pre></div><a href='#' onClick='toggleBox("stack-trace21491673", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace21491673'><pre>java.lang.reflect.UndeclaredThrowableException
+	at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 	at base.BaseTest.setup(BaseTest.java:31)
 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2510,14 +2510,14 @@ Caused by: java.lang.reflect.InvocationTargetException
 	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 	at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 	... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.10&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2533,7 +2533,7 @@ Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
 	... 34 more
 </pre></div></td>
 <td>0</td>
-<td>testCases.FastFreightTest@222a59e6</td></tr>
+<td>testCases.FastFreightTest@17d919b6</td></tr>
 </table><p>
 </body>
 </html>

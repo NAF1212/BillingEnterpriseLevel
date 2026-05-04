@@ -2,60 +2,99 @@ package driver;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
+import org.openqa.selenium.edge.EdgeOptions;
 import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.firefox.FirefoxOptions;
 
 import com.epam.healenium.SelfHealingDriver;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 
+import java.util.Arrays;
+
 public class DriverFactory {
 
-	private static ThreadLocal<WebDriver> driver = new ThreadLocal<>();
+    // ✅ Thread-safe Healenium driver
+    private static ThreadLocal<SelfHealingDriver> driver = new ThreadLocal<>();
 
-	public static void initDriver(String browser) {
+    public static void initDriver(String browser) {
 
-		WebDriver delegate;
+        WebDriver delegate;
 
-		switch (browser.toLowerCase()) {
+        switch (browser.toLowerCase()) {
 
-		case "chrome":
-			WebDriverManager.chromedriver().setup();
-			delegate = new ChromeDriver();
-			break;
+            case "chrome":
+                WebDriverManager.chromedriver().setup();
 
-		case "edge":
-			WebDriverManager.edgedriver().setup();
-			delegate = new EdgeDriver();
-			break;
+                ChromeOptions chromeOptions = new ChromeOptions();
 
-		case "firefox":
-			WebDriverManager.firefoxdriver().setup();
-			delegate = new FirefoxDriver();
-			break;
+                // 🔥 IMPORTANT FIXES for your loader issue
+                chromeOptions.addArguments("--start-maximized");
+                chromeOptions.addArguments("--disable-blink-features=AutomationControlled");
+                chromeOptions.addArguments("--disable-features=SameSiteByDefaultCookies");
+                chromeOptions.addArguments("--disable-features=CookiesWithoutSameSiteMustBeSecure");
+                chromeOptions.addArguments("--disable-infobars");
 
-		default:
-			throw new RuntimeException("Browser not supported: " + browser);
-		}
+                // 🔐 Avoid detection
+                chromeOptions.setExperimentalOption("excludeSwitches",
+                        Arrays.asList("enable-automation"));
+                chromeOptions.setExperimentalOption("useAutomationExtension", false);
 
-		// Wrap WebDriver with SelfHealingDriver
-		WebDriver healingDriver = SelfHealingDriver.create(delegate);
+                // 🔓 Handle insecure site (your "Not Secure" issue)
+                chromeOptions.setAcceptInsecureCerts(true);
 
-		driver.set(healingDriver);
+                delegate = new ChromeDriver(chromeOptions);
+                break;
 
-		getDriver().manage().window().maximize();
-		getDriver().manage().deleteAllCookies();
-	}
+            case "edge":
+                WebDriverManager.edgedriver().setup();
 
-	public static WebDriver getDriver() {
-		return driver.get();
-	}
+                EdgeOptions edgeOptions = new EdgeOptions();
+                edgeOptions.addArguments("--start-maximized");
 
-	public static void quitDriver() {
+                delegate = new EdgeDriver(edgeOptions);
+                break;
 
-		if (driver.get() != null) {
-			driver.get().quit();
-			driver.remove();
-		}
-	}
+            case "firefox":
+                WebDriverManager.firefoxdriver().setup();
+
+                FirefoxOptions firefoxOptions = new FirefoxOptions();
+                firefoxOptions.addArguments("--start-maximized");
+
+                delegate = new FirefoxDriver(firefoxOptions);
+                break;
+
+            default:
+                throw new RuntimeException("Browser not supported: " + browser);
+        }
+
+        // 🔥 Wrap with Healenium
+        SelfHealingDriver healingDriver = SelfHealingDriver.create(delegate);
+        driver.set(healingDriver);
+
+        // ✅ Basic setup
+        getDriver().manage().deleteAllCookies();
+
+        System.out.println("✅ Healenium Driver Initialized: " + getDriver().getClass());
+    }
+
+    public static SelfHealingDriver getDriver() {
+
+        if (driver.get() == null) {
+            throw new RuntimeException("Driver not initialized. Call initDriver() first.");
+        }
+
+        return driver.get();
+    }
+
+    public static void quitDriver() {
+
+        if (driver.get() != null) {
+            driver.get().quit();
+            driver.remove();
+            System.out.println("🧹 Driver closed");
+        }
+    }
 }

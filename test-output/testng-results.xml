@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="18" passed="0" failed="0" skipped="18">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-03-25T15:23:44 IST" name="Default suite" finished-at="2026-03-25T15:24:54 IST" duration-ms="70269">
+  <suite started-at="2026-04-19T12:54:01 IST" name="Default suite" finished-at="2026-04-19T12:55:48 IST" duration-ms="107065">
     <groups>
     </groups>
-    <test started-at="2026-03-25T15:23:44 IST" name="Default test" finished-at="2026-03-25T15:24:54 IST" duration-ms="70269">
+    <test started-at="2026-04-19T12:54:01 IST" name="Default test" finished-at="2026-04-19T12:55:48 IST" duration-ms="107065">
       <class name="testCases.FastFreightTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:23:46 IST" name="setup" finished-at="2026-03-25T15:24:53 IST" duration-ms="66634" status="FAIL">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:54:04 IST" name="setup" finished-at="2026-04-19T12:55:47 IST" duration-ms="103504" status="FAIL">
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -48,14 +48,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -75,7 +75,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:53 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:53 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -99,17 +99,17 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="4">
               <value>
-                <![CDATA[23810]]>
+                <![CDATA[468536]]>
               </value>
             </param>
             <param index="5">
               <value>
-                <![CDATA[474044]]>
+                <![CDATA[604563]]>
               </value>
             </param>
             <param index="6">
               <value>
-                <![CDATA[56381]]>
+                <![CDATA[415446]]>
               </value>
             </param>
             <param index="7">
@@ -129,7 +129,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[96]]>
               </value>
             </param>
             <param index="11">
@@ -139,7 +139,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="12">
               <value>
-                <![CDATA[1]]>
+                <![CDATA[345]]>
               </value>
             </param>
             <param index="13">
@@ -151,7 +151,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -188,14 +188,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -215,11 +215,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:53 IST" name="setup" finished-at="2026-03-25T15:24:53 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:53 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:53 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -233,7 +233,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="2">
               <value>
-                <![CDATA[2 Collect]]>
+                <![CDATA[3 Prepaid ]]>
               </value>
             </param>
             <param index="3">
@@ -243,17 +243,17 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="4">
               <value>
-                <![CDATA[23810]]>
+                <![CDATA[468536]]>
               </value>
             </param>
             <param index="5">
               <value>
-                <![CDATA[474044]]>
+                <![CDATA[604563]]>
               </value>
             </param>
             <param index="6">
               <value>
-                <![CDATA[56381]]>
+                <![CDATA[415446]]>
               </value>
             </param>
             <param index="7">
@@ -263,17 +263,17 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="8">
               <value>
-                <![CDATA[1]]>
+                <![CDATA[3]]>
               </value>
             </param>
             <param index="9">
               <value>
-                <![CDATA[1]]>
+                <![CDATA[3]]>
               </value>
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[120]]>
               </value>
             </param>
             <param index="11">
@@ -283,7 +283,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="12">
               <value>
-                <![CDATA[1]]>
+                <![CDATA[1200]]>
               </value>
             </param>
             <param index="13">
@@ -295,7 +295,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -332,14 +332,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -359,11 +359,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -417,7 +417,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[72]]>
               </value>
             </param>
             <param index="11">
@@ -427,7 +427,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="12">
               <value>
-                <![CDATA[1]]>
+                <![CDATA[1650]]>
               </value>
             </param>
             <param index="13">
@@ -439,7 +439,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -476,14 +476,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -503,11 +503,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -561,7 +561,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[45]]>
               </value>
             </param>
             <param index="11">
@@ -571,7 +571,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="12">
               <value>
-                <![CDATA[1]]>
+                <![CDATA[5600]]>
               </value>
             </param>
             <param index="13">
@@ -583,7 +583,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -620,14 +620,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -647,11 +647,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -705,7 +705,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[96]]>
               </value>
             </param>
             <param index="11">
@@ -727,7 +727,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -764,14 +764,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -791,11 +791,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -849,7 +849,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[172]]>
               </value>
             </param>
             <param index="11">
@@ -871,7 +871,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -908,14 +908,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -935,11 +935,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="4" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -993,7 +993,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[189]]>
               </value>
             </param>
             <param index="11">
@@ -1015,7 +1015,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1052,14 +1052,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1079,11 +1079,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -1137,7 +1137,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[789]]>
               </value>
             </param>
             <param index="11">
@@ -1159,7 +1159,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1196,14 +1196,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1223,11 +1223,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="1" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -1281,7 +1281,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[56]]>
               </value>
             </param>
             <param index="11">
@@ -1291,7 +1291,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="12">
               <value>
-                <![CDATA[1]]>
+                <![CDATA[245]]>
               </value>
             </param>
             <param index="13">
@@ -1303,7 +1303,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1340,14 +1340,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1367,11 +1367,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -1425,7 +1425,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[45]]>
               </value>
             </param>
             <param index="11">
@@ -1435,7 +1435,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="12">
               <value>
-                <![CDATA[1]]>
+                <![CDATA[456]]>
               </value>
             </param>
             <param index="13">
@@ -1447,7 +1447,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1484,14 +1484,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1511,11 +1511,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -1569,7 +1569,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[789]]>
               </value>
             </param>
             <param index="11">
@@ -1579,7 +1579,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="12">
               <value>
-                <![CDATA[1]]>
+                <![CDATA[678]]>
               </value>
             </param>
             <param index="13">
@@ -1591,7 +1591,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1628,14 +1628,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1655,11 +1655,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -1713,7 +1713,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[123]]>
               </value>
             </param>
             <param index="11">
@@ -1735,7 +1735,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1772,14 +1772,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1799,11 +1799,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -1857,7 +1857,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[234]]>
               </value>
             </param>
             <param index="11">
@@ -1879,7 +1879,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -1916,14 +1916,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -1943,11 +1943,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -2001,7 +2001,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[45]]>
               </value>
             </param>
             <param index="11">
@@ -2023,7 +2023,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2060,14 +2060,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2087,11 +2087,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -2145,7 +2145,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[67]]>
               </value>
             </param>
             <param index="11">
@@ -2167,7 +2167,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2204,14 +2204,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2231,11 +2231,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -2289,7 +2289,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[87]]>
               </value>
             </param>
             <param index="11">
@@ -2311,7 +2311,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2348,14 +2348,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2375,11 +2375,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -2433,7 +2433,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[98]]>
               </value>
             </param>
             <param index="11">
@@ -2455,7 +2455,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2492,14 +2492,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -2519,11 +2519,11 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createFreightBill -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="setup" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="setup" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@222a59e6]" started-at="2026-03-25T15:24:54 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-03-25T15:24:54 IST" duration-ms="0" status="SKIP">
+        <test-method signature="createFreightBill(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:testCases.FastFreightTest@17d919b6]" started-at="2026-04-19T12:55:48 IST" name="createFreightBill" data-provider="billingData" finished-at="2026-04-19T12:55:48 IST" duration-ms="0" status="SKIP">
           <params>
             <param index="0">
               <value>
@@ -2577,7 +2577,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
             </param>
             <param index="10">
               <value>
-                <![CDATA[0]]>
+                <![CDATA[145]]>
               </value>
             </param>
             <param index="11">
@@ -2599,7 +2599,7 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
           <exception class="java.lang.reflect.UndeclaredThrowableException">
             <full-stacktrace>
               <![CDATA[java.lang.reflect.UndeclaredThrowableException
-at jdk.proxy2/jdk.proxy2.$Proxy14.get(Unknown Source)
+at jdk.proxy2/jdk.proxy2.$Proxy16.get(Unknown Source)
 at base.BaseTest.setup(BaseTest.java:31)
 at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
@@ -2636,14 +2636,14 @@ at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethod
 at java.base/java.lang.reflect.Method.invoke(Method.java:580)
 at com.epam.healenium.handlers.proxy.SelfHealingProxyInvocationHandler.invoke(SelfHealingProxyInvocationHandler.java:60)
 ... 32 more
-Caused by: org.openqa.selenium.TimeoutException: timeout: Timed out receiving message from renderer: 57.554
-  (Session info: chrome=146.0.7680.80)
+Caused by: org.openqa.selenium.WebDriverException: unknown error: net::ERR_CONNECTION_TIMED_OUT
+  (Session info: chrome=147.0.7727.57)
 Build info: version: '4.20.0', revision: '866c76ca80'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.10'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [46e2984ac3b10fe1a63d83328e79a4f8, get {url=https://atm.fastfrate.com/preprod}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 146.0.7680.80, chrome: {chromedriverVersion: 146.0.7680.165 (4b989da09e1..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54675}, goog:processID: 4220, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54675/devtoo..., se:cdpVersion: 146.0.7680.80, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 46e2984ac3b10fe1a63d83328e79a4f8
+Command: [c1b5d16167a63cb72f01200e1b147b89, get {url=https://atm.fastfrate.com/auth-dev/}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.57, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\MDNAFI~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54877}, goog:processID: 29036, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54877/devtoo..., se:cdpVersion: 147.0.7727.57, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: c1b5d16167a63cb72f01200e1b147b89
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)

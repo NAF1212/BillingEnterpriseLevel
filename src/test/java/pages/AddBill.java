@@ -59,7 +59,7 @@ public class AddBill extends BasePage {
 	@FindBy(xpath = "//input[contains(@id,'inputqty_')]")
 	private List<WebElement> quantityInputs;
 
-	@FindBy(xpath = "//input[contains(@id,'inputpiece_')]")
+	@FindBy(xpath = "//div[@class='form-group labelWhiteBg']//input[@id='inputpiece_0']")
 	private List<WebElement> piecesInputs;
 
 	@FindBy(xpath = "//input[contains(@id,'inputcuft_')]")
@@ -191,6 +191,7 @@ public class AddBill extends BasePage {
 	
 	public void enterThirdParty(String thirdParty) {
 		sendKeys(thirdPartyInput, thirdParty);
+		selectSuggestion();
 	}
 
 	public void enterLineItem(String qty, String pieces, String cuft, String description) {

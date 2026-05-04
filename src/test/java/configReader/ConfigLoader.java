@@ -13,7 +13,7 @@ public class ConfigLoader {
         String env = System.getProperty("env");
 
         if (env == null) {
-            env = "int";  // default environment
+            env = "qa";  // default environment
         }
 
         try {
